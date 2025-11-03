@@ -16,5 +16,11 @@
   "bugs": {
     "url": "https://github.com/Arufiand/blog-service-query-services/issues"
   },
-  "homepage": "https://github.com/Arufiand/blog-service-query-services#readme"
+  "homepage": "https://github.com/Arufiand/blog-service-query-services#readme",
+  "dependencies": {
+    "axios": "^1.13.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
 }
